@@ -1,0 +1,5 @@
+
+[2025-10-14 09:12:31] Lote cadastrado: L01
+[2025-10-14 09:18:02] Colheita registrada para lote 1
+[2025-10-14 09:25:47] Venda registrada para lote 1
+[2025-10-14 09:30:00] Relatórios exportados (JSON).

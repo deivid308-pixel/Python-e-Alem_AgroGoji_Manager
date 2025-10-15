@@ -1,0 +1,36 @@
+{
+  "produtividade": [
+    {
+      "ID": 1,
+      "COD_LOTE": "L01",
+      "AREA_HA": 1.5,
+      "KG_TOTAL": 980.0,
+      "BRIX_MEDIO": 14.2,
+      "KG_HA": 653.333
+    },
+    {
+      "ID": 2,
+      "COD_LOTE": "L02",
+      "AREA_HA": 2.0,
+      "KG_TOTAL": 1500.0,
+      "BRIX_MEDIO": 13.9,
+      "KG_HA": 750.0
+    }
+  ],
+  "custos_margem": [
+    {
+      "ID": 1,
+      "COD_LOTE": "L01",
+      "CUSTO_TOTAL": 1150.0,
+      "RECEITA": 17910.0,
+      "MARGEM": 16760.0
+    },
+    {
+      "ID": 2,
+      "COD_LOTE": "L02",
+      "CUSTO_TOTAL": 1800.0,
+      "RECEITA": 28650.0,
+      "MARGEM": 26850.0
+    }
+  ]
+}

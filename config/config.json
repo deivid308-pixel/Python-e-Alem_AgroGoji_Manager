@@ -1,0 +1,9 @@
+
+{
+  "oracle": {
+    "dsn": "SEU_HOST_FIAP:SEU_PORTA/SUA_INSTANCIA",
+    "user_env": "ORA_USER",
+    "pass_env": "ORA_PASS"
+  },
+  "export_dir": "assets/exports"
+}
